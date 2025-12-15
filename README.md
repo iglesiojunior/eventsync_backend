@@ -97,18 +97,3 @@ Nest is an MIT-licensed open source project. It can grow thanks to the sponsors 
 ## License
 
 Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
-
-## Uso de Inteligência Artificial
-
-Este projeto foi desenvolvido com suporte de ferramentas de Inteligência Artificial, conforme permitido nas diretrizes da disciplina.
-
-### Ferramentas Utilizadas:
-- **Google Gemini**: Auxiliou na estruturação inicial do projeto, planejamento da arquitetura (implementação das camadas Clean/DDD), e geração de boilerplates para Controllers, Services e DTOs.
-- **IDE (VS Code) + AI Extensions**: Utilizado para autocompletar código e correções rápidas de sintaxe e imports.
-
-### Como a IA foi utilizada:
-1.  **Geração de Código Base**: O esqueleto dos módulos (Auth, Events, Registrations, Social) e a configuração do NestJS foram gerados com auxílio da IA para acelerar o desenvolvimento.
-2.  **Refinamento e Lógica de Negócio**: A lógica específica (ex: regras de Check-in, validação de amizade apenas entre participantes do mesmo evento) foi implementada e revisada manualmente para garantir o atendimento aos requisitos do projeto.
-3.  **Documentação**: A documentação Swagger e este README foram aprimorados com sugestões da IA.
-
-Todas as soluções geradas foram revisadas, testadas e adaptadas para garantir a coesão do sistema e o cumprimento das regras de negócio.
